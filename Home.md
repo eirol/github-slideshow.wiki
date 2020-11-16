@@ -1,4 +1,4 @@
-# Welcome to our wiki!
+Welcome to our wiki!
 
 We have just opened it, so you might not find much around here, but be patient. We are working hard to make this wiki a place as magical :sparkles:, interesting and cozy as you deserve it to be. :sparkles: :sparkles:
 
